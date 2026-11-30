@@ -7,6 +7,6 @@
 
 ## About Me
 
-I'm Emily, a robotics builder and investor.
+I'm Emily, a robotics builder (ex-amazon robotics, mit) and investor @a16z.
 
 

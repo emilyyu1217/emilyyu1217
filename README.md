@@ -7,7 +7,6 @@
 
 ## About Me
 
-I'm Emily Yu, a developer passionate about building great software.
+I'm Emily, a robotics builder and investor.
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=emilyyu1217&theme=react-dark&hide_border=true)
 
